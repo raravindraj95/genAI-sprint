@@ -1,0 +1,33 @@
+style,ticket,expected,predicted,correct,input_tokens,output_tokens,finish_reason,raw_output
+zero_shot,I was charged twice for my subscription this month.,Billing,Billing,1,38,1,FinishReason.STOP,Billing
+zero_shot,The app crashes every time I open the settings page.,Technical,Technical,1,39,1,FinishReason.STOP,Technical
+zero_shot,I forgot my password and the reset email never arrives.,Account,Technical,0,39,1,FinishReason.STOP,Technical
+zero_shot,How do I get a refund for the annual plan?,Billing,Billing,1,39,1,FinishReason.STOP,Billing
+zero_shot,The dashboard is very slow and sometimes shows an error 500.,Technical,Technical,1,43,1,FinishReason.STOP,Technical
+zero_shot,Please change the email address on my account.,Account,Account,1,37,1,FinishReason.STOP,Account
+zero_shot,Do you have an office in Chennai?,Other,Other,1,36,1,FinishReason.STOP,Other
+zero_shot,My invoice shows the wrong company name.,Billing,Billing,1,36,1,FinishReason.STOP,Billing
+few_shot,I was charged twice for my subscription this month.,Billing,Billing,1,86,1,FinishReason.STOP,Billing
+few_shot,The app crashes every time I open the settings page.,Technical,Technical,1,87,1,FinishReason.STOP,Technical
+few_shot,I forgot my password and the reset email never arrives.,Account,Account,1,87,1,FinishReason.STOP,Account
+few_shot,How do I get a refund for the annual plan?,Billing,Billing,1,87,1,FinishReason.STOP,Billing
+few_shot,The dashboard is very slow and sometimes shows an error 500.,Technical,Technical,1,91,1,FinishReason.STOP,Technical
+few_shot,Please change the email address on my account.,Account,Account,1,85,1,FinishReason.STOP,Account
+few_shot,Do you have an office in Chennai?,Other,Other,1,84,1,FinishReason.STOP,Other
+few_shot,My invoice shows the wrong company name.,Billing,Billing,1,84,1,FinishReason.STOP,Billing
+role_based,I was charged twice for my subscription this month.,Billing,Billing,1,47,1,FinishReason.STOP,Billing
+role_based,The app crashes every time I open the settings page.,Technical,Technical,1,48,1,FinishReason.STOP,Technical
+role_based,I forgot my password and the reset email never arrives.,Account,Account,1,48,1,FinishReason.STOP,Account
+role_based,How do I get a refund for the annual plan?,Billing,Billing,1,48,1,FinishReason.STOP,Billing
+role_based,The dashboard is very slow and sometimes shows an error 500.,Technical,Technical,1,52,1,FinishReason.STOP,Technical
+role_based,Please change the email address on my account.,Account,Account,1,46,1,FinishReason.STOP,Account
+role_based,Do you have an office in Chennai?,Other,Other,1,45,1,FinishReason.STOP,Other
+role_based,My invoice shows the wrong company name.,Billing,Billing,1,45,1,FinishReason.STOP,Billing
+chain_of_thought,I was charged twice for my subscription this month.,Billing,Billing,1,59,39,FinishReason.STOP,"The user is reporting an issue regarding money being charged twice for their subscription. This directly relates to payments, invoices, and financial transactions. Therefore, the appropriate classification is Billing. |  | Label: Billing"
+chain_of_thought,The app crashes every time I open the settings page.,Technical,Technical,1,60,70,FinishReason.STOP,"Step 1: Analyze the ticket description, which mentions the application crashing specifically when accessing the settings page. | Step 2: Determine that app crashes, bugs, and software malfunctions fall under IT and product functionality support. | Step 3: Match this category to the provided options, identifying ""Technical"" as the correct fit. |  | Label: Technical"
+chain_of_thought,I forgot my password and the reset email never arrives.,Account,Account,1,60,52,FinishReason.STOP,"The user is unable to access their account because they forgot their password and cannot receive the reset email. Password recovery and login issues are related to user profiles and access control rather than payments or software bugs. Therefore, this falls under account management. |  | Label: Account"
+chain_of_thought,How do I get a refund for the annual plan?,Billing,Billing,1,60,55,FinishReason.STOP,"The customer is asking about how to receive money back (""get a refund"") for a subscription (""annual plan""). Financial transactions and refunds are directly related to monetary charges and invoices. Therefore, this inquiry falls under financial management rather than technical issues or account settings. |  | Label: Billing"
+chain_of_thought,The dashboard is very slow and sometimes shows an error 500.,Technical,Technical,1,64,54,FinishReason.STOP,"The user is reporting issues with the performance of the dashboard, specifically mentioning slowness and an error 500. These are system-related performance and server error issues rather than billing or account settings. Therefore, the ticket falls under technical support. |  | Label: Technical"
+chain_of_thought,Please change the email address on my account.,Account,Account,1,58,56,FinishReason.STOP,"The user is requesting a modification to their personal user profile, specifically updating their registered email address. This action is related to managing user credentials and profile details rather than financial transactions, software bugs, or general inquiries. Therefore, it falls under profile and access management. |  | Label: Account"
+chain_of_thought,Do you have an office in Chennai?,Other,Other,1,57,90,FinishReason.STOP,"Step 1: Analyze the customer's question, which asks about the physical location or office presence of the company in Chennai. | Step 2: Evaluate the categories (Billing, Technical, Account, Other); since location inquiries do not relate to payments, technical issues, or account management, it falls outside those specific domains. | Step 3: Conclude that general inquiries about company offices are best classified as ""Other"". |  | Label: Other"
+chain_of_thought,My invoice shows the wrong company name.,Billing,Billing,1,57,62,FinishReason.STOP,"Step 1: Analyze the ticket to understand the user's issue, which relates to an error on an invoice. | Step 2: Compare the issue to the given categories (Billing, Technical, Account, Other). Since it concerns invoices and financial documents, it falls under Billing. |  | Label: Billing"
