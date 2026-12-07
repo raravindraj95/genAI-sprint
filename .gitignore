@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets: never commit keys
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+
+# Vector database files (rebuilt by ingest.py)
+chroma_db/
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log
